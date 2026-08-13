@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details | HomeMart</title>
+  <meta name="description" content="Detailed view of furniture and décor items at HomeMart." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="details">
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Free delivery on orders above ₹1500</span>
+      <div class="topbar-links">
+        <a href="about.html">Our Story</a>
+        <a href="contact.html">Support</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand"><span class="brand-mark"><i class="fa-solid fa-house"></i></span><span>HomeMart</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Shop</a></li>
+          <li><a href="products.html?category=Living%20Room">Living Room</a></li>
+          <li><a href="products.html?category=Bedroom">Bedroom</a></li>
+          <li><a href="products.html?category=Dining%20%26%20Kitchen">Dining & Kitchen</a></li>
+          <li><a href="products.html?category=Office%20%26%20Decor">Office & Decor</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-button" id="global-search-button" aria-label="Search products"><i class="fas fa-search"></i></button>
+        <a href="wishlist.html" class="icon-button" aria-label="Wishlist"><i class="fas fa-heart"></i><span class="count-badge wishlist-count">0</span></a>
+        <a href="cart.html" class="icon-button" aria-label="Shopping cart"><i class="fas fa-shopping-cart"></i><span class="count-badge cart-count">0</span></a>
+        <a href="login.html" class="nav-user" data-user-link><i class="fas fa-user"></i><span>Login</span></a>
+        <button class="nav-toggle" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div id="product-detail-content" class="product-detail-layout"></div>
+      </div>
+    </section>
+
+    <section class="section review-section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Product Reviews</h2>
+        </div>
+        <div class="review-list">
+          <article class="review-item">
+            <div class="review-item-header">
+              <strong>Priya S.</strong>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+            <span>“High quality craftsmanship and a comfortable finish that feels premium in daily use.”</span>
+          </article>
+          <article class="review-item">
+            <div class="review-item-header">
+              <strong>Rohit V.</strong>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div>
+            </div>
+            <span>“Looks elegant and fits perfectly into our modern home. Setup was easy and the finish stands out.”</span>
+          </article>
+          <article class="review-item">
+            <div class="review-item-header">
+              <strong>Ananya A.</strong>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+            <span>“I love the textures and subtle details. It feels like a design studio piece rather than mass market furniture.”</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Related Products</h2>
+        </div>
+        <div class="related-products" id="related-products"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand"><span class="brand-mark"><i class="fa-solid fa-house"></i></span><span>HomeMart</span></a>
+          <p>premium furniture and décor for warm, beautiful living spaces.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Categories</h4>
+          <ul class="footer-list">
+            <li><a href="products.html?category=Living%20Room">Living Room</a></li>
+            <li><a href="products.html?category=Bedroom">Bedroom</a></li>
+            <li><a href="products.html?category=Dining%20%26%20Kitchen">Dining</a></li>
+            <li><a href="products.html?category=Office%20%26%20Decor">Office</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Customer Service</h4>
+          <ul class="footer-list">
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Follow Us</h4>
+          <div class="footer-socials">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 HomeMart. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

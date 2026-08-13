@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register | HomeMart</title>
+  <meta name="description" content="Create a new HomeMart account." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="auth">
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Free delivery on orders above ₹1500</span>
+      <div class="topbar-links">
+        <a href="about.html">Our Story</a>
+        <a href="contact.html">Support</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand"><span class="brand-mark"><i class="fa-solid fa-house"></i></span><span>HomeMart</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-button" id="global-search-button" aria-label="Search products"><i class="fas fa-search"></i></button>
+        <a href="wishlist.html" class="icon-button" aria-label="Wishlist"><i class="fas fa-heart"></i><span class="count-badge wishlist-count">0</span></a>
+        <a href="cart.html" class="icon-button" aria-label="Shopping cart"><i class="fas fa-shopping-cart"></i><span class="count-badge cart-count">0</span></a>
+        <a href="login.html" class="nav-user" data-user-link><i class="fas fa-user"></i><span>Login</span></a>
+        <button class="nav-toggle" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container auth-wrap">
+        <div class="auth-card">
+          <h2>Create Your Account</h2>
+          <p>Join HomeMart and furnish your dream home with confidence.</p>
+
+          <form id="register-form">
+            <div class="form-field">
+              <label for="register-name">Full Name</label>
+              <input id="register-name" type="text" required />
+            </div>
+            <div class="form-field">
+              <label for="register-email">Email</label>
+              <input id="register-email" type="email" required />
+            </div>
+            <div class="form-field">
+              <label for="register-phone">Phone</label>
+              <input id="register-phone" type="tel" required />
+            </div>
+            <div class="form-field">
+              <label for="register-password">Password</label>
+              <input id="register-password" type="password" required />
+            </div>
+            <div class="form-field">
+              <label for="register-confirm">Confirm Password</label>
+              <input id="register-confirm" type="password" required />
+            </div>
+            <div class="check-row">
+              <input id="register-terms" type="checkbox" />
+              <label for="register-terms">I agree to the terms and conditions</label>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Create Account</button>
+            <p style="text-align: center; margin-top: 16px;">Already have an account? <a href="login.html">Login</a></p>
+          </form>
+        </div>
+
+        <div class="auth-visual">
+          <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80" alt="Modern living room" />
+          <div class="overlay"></div>
+          <div class="auth-visual-content">
+            <h3>Design spaces you love.</h3>
+            <p>Bring comfort and aesthetics together with HomeMart collections curated for everyday living.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/products.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HomeMart – Furniture & Decor</title>
+  <meta name="description" content="HomeMart – Furniture & Decor. Make Your Home Beautiful." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="home">
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Free delivery on orders above ₹1500</span>
+      <div class="topbar-links">
+        <a href="about.html">Our Story</a>
+        <a href="contact.html">Support</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand" aria-label="HomeMart home page">
+        <span class="brand-mark"><i class="fa-solid fa-house"></i></span>
+        <span>HomeMart</span>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="products.html">Shop</a></li>
+          <li><a href="products.html?category=Living%20Room">Living Room</a></li>
+          <li><a href="products.html?category=Bedroom">Bedroom</a></li>
+          <li><a href="products.html?category=Dining%20%26%20Kitchen">Dining & Kitchen</a></li>
+          <li><a href="products.html?category=Office%20%26%20Decor">Office & Decor</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-button" id="global-search-button" aria-label="Search products"><i class="fas fa-search"></i></button>
+        <a href="wishlist.html" class="icon-button" aria-label="Wishlist">
+          <i class="fas fa-heart"></i>
+          <span class="count-badge wishlist-count">0</span>
+        </a>
+        <a href="cart.html" class="icon-button" aria-label="Shopping cart">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="count-badge cart-count">0</span>
+        </a>
+        <a href="login.html" class="nav-user" data-user-link>
+          <i class="fas fa-user"></i>
+          <span>Login</span>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <span class="eyebrow">Crafted for daily comfort</span>
+        <h1>Transform Your Space</h1>
+        <p>Beautiful furniture designed for comfortable living.</p>
+        <div class="button-group">
+          <a href="products.html" class="btn btn-primary">Shop Now</a>
+          <a href="#collections" class="btn btn-secondary">Explore Collection</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="collections">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Shop by Room</h2>
+          <p>Discover furniture and décor that brings warmth, comfort, and personality into every corner of your home.</p>
+        </div>
+
+        <div class="category-grid">
+          <article class="category-card" data-category="Living Room">
+            <div class="category-icon"><i class="fa-solid fa-couch"></i></div>
+            <h3>Living Room</h3>
+            <div class="category-count">0 items</div>
+          </article>
+          <article class="category-card" data-category="Bedroom">
+            <div class="category-icon"><i class="fa-solid fa-bed"></i></div>
+            <h3>Bedroom</h3>
+            <div class="category-count">0 items</div>
+          </article>
+          <article class="category-card" data-category="Dining & Kitchen">
+            <div class="category-icon"><i class="fa-solid fa-utensils"></i></div>
+            <h3>Dining & Kitchen</h3>
+            <div class="category-count">0 items</div>
+          </article>
+          <article class="category-card" data-category="Office & Decor">
+            <div class="category-icon"><i class="fa-solid fa-briefcase"></i></div>
+            <h3>Office & Decor</h3>
+            <div class="category-count">0 items</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Featured Products</h2>
+          <p>Curated essentials for elegant everyday living, from signature sofas to bedside treasures.</p>
+        </div>
+        <div class="products-grid" id="featured-products"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="offer-section">
+          <div class="offer-image" aria-label="Summer home collection"></div>
+          <div class="offer-content">
+            <span class="eyebrow" style="color: var(--brown-dark); background: rgba(139,107,74,0.08); border-color: rgba(139,107,74,0.12);">Summer Home Collection</span>
+            <h3>Up to 30% OFF</h3>
+            <p>Refresh your rooms with lounge-worthy furniture, warm décor pieces, and everyday comfort upgrades for the season ahead.</p>
+            <a href="products.html" class="btn btn-primary">Shop Offers</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Why Choose HomeMart</h2>
+          <p>Premium design, trusted quality, and a thoughtful shopping experience from start to finish.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-truck-fast"></i></div>
+            <h3>Free Delivery</h3>
+            <p>Fast doorstep delivery on selected furniture collections across the country.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <h3>Secure Shopping</h3>
+            <p>Protected checkout and trusted service for every order we deliver.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-star"></i></div>
+            <h3>Quality Furniture</h3>
+            <p>Thoughtful craftsmanship and durable finishes made to fit real homes.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-headset"></i></div>
+            <h3>Customer Support</h3>
+            <p>Friendly experts ready to help with design inspiration and order guidance.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Customer Reviews</h2>
+          <p>Homeowners choose HomeMart for spaces that feel warm, stylish, and deeply lived in.</p>
+        </div>
+
+        <div class="review-grid">
+          <article class="review-card">
+            <div class="review-header">
+              <img class="review-avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="Sarah" />
+              <div class="review-meta">
+                <h4>Sarah M.</h4>
+                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              </div>
+            </div>
+            <p>“Our living room finally feels complete. The sofa quality is outstanding and the delivery experience was smooth and professional.”</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-header">
+              <img class="review-avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="Amit" />
+              <div class="review-meta">
+                <h4>Amit P.</h4>
+                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              </div>
+            </div>
+            <p>“The dining set looked even better in person. Cozy, premium, and worth every rupee. The home styling feels elevated.”</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-header">
+              <img class="review-avatar" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80" alt="Nisha" />
+              <div class="review-meta">
+                <h4>Nisha R.</h4>
+                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div>
+              </div>
+            </div>
+            <p>“Beautiful pieces and quick support from the team. We ordered a desk and chair set for our home office and the finish is incredible.”</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-header">
+              <img class="review-avatar" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80" alt="Rahul" />
+              <div class="review-meta">
+                <h4>Rahul K.</h4>
+                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              </div>
+            </div>
+            <p>“The bedroom collection gave our apartment a softer and more premium vibe. Everything felt calming, elegant, and easy to style.”</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="newsletter">
+          <h3>Get 10% Off Your First Order</h3>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Your email address" aria-label="Email address" required />
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand" aria-label="HomeMart home page">
+            <span class="brand-mark"><i class="fa-solid fa-house"></i></span>
+            <span>HomeMart</span>
+          </a>
+          <p>premium furniture and décor for warm, beautiful living spaces.</p>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Customer Service</h4>
+          <ul class="footer-list">
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Categories</h4>
+          <ul class="footer-list">
+            <li><a href="products.html?category=Living%20Room">Living Room</a></li>
+            <li><a href="products.html?category=Bedroom">Bedroom</a></li>
+            <li><a href="products.html?category=Dining%20%26%20Kitchen">Dining</a></li>
+            <li><a href="products.html?category=Office%20%26%20Decor">Office</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Follow Us</h4>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          </div>
+          <div class="footer-newsletter" style="margin-top: 18px;">
+            <input type="email" placeholder="Email address" aria-label="Footer newsletter email" />
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">© 2026 HomeMart. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
