@@ -73,21 +73,7 @@ HomeMart/
 3. Open `index.html` in your browser.
 4. Browse the site and test the cart, filters, wishlist and checkout flows.
 
-## Screenshots
-Add screenshots of the homepage, products page, cart and checkout here after running the project locally.
 
-## Live Demo
-No live deployment is configured by default. You can deploy to GitHub Pages or Netlify after finalizing the site.
-
-## GitHub Repository
-Add your GitHub repository URL here after pushing the project.
-
-## Internship Task
-Task ID: WD-EC-004
-
-Student Code: DAS-EC-004
-
-Industry: Home & Lifestyle
 
 Company: Data Alcott Systems
 
